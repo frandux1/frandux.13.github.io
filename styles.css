@@ -1,0 +1,105 @@
+/* Fuente bonita */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #fff8f0;
+    color: #5a4634;
+}
+
+/* Encabezado */
+header {
+    background: #d97757;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1565958011703-44c5b9b8a1e0') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4b860;
+    color: #5a4634;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #d97757;
+    color: white;
+}
+
+/* Productos */
+.productos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Contacto */
+.contacto {
+    background: #f4b860;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #d97757;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
